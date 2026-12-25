@@ -21,7 +21,7 @@ body:
     attributes:
       label: Done when
       description: List checks that someone else can run.
-      value: "- [ ] "
+      placeholder: "- [ ] One check per line"
     validations:
       required: true
   - type: textarea

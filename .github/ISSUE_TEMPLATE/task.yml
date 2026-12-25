@@ -13,6 +13,6 @@ body:
     id: done
     attributes:
       label: Done when
-      value: "- [ ] "
+      placeholder: "- [ ] One check per line"
     validations:
       required: true
