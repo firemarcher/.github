@@ -1,0 +1,36 @@
+name: Bug
+description: Something does not work as expected
+type: Bug
+body:
+  - type: markdown
+    attributes:
+      value: Leave out account numbers, access keys and customer data.
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happens
+      description: Include the exact error text if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should happen
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      options:
+        - Local
+        - Development
+        - Production
+    validations:
+      required: true
